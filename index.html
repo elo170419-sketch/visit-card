@@ -3,13 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Сибагатуллин Дамир — визитка</title>
+  <title>Сибагатуллин Дамир — портфолио</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
   <header class="header">
-    <a class="logo" href="#top">Дамир Сибагатуллин</a>
+    <a class="logo" href="#top">
+      <span class="logo-dot"></span>
+      Дамир Сибагатуллин
+    </a>
 
     <input type="checkbox" id="nav-toggle" class="nav-toggle">
     <label for="nav-toggle" class="nav-burger" aria-label="Открыть меню">☰</label>
@@ -24,40 +27,85 @@
   <main id="top">
 
     <section class="hero">
-      <h1>Сибагатуллин Дамир</h1>
-      <p>Учусь верстать и делать простые сайты.</p>
+      <div class="hero-badge">УЧЕБНЫЙ ПРОЕКТ · 2026</div>
+      <h1>Сибагатуллин<br><span>Дамир</span></h1>
+      <p class="hero-lead">
+        Учусь веб-разработке: верстаю адаптивные страницы на HTML и CSS, разбираюсь с React, ASP.NET и базами данных.
+      </p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#about">Подробнее обо мне</a>
+        <a class="btn-ghost" href="#contacts">Связаться</a>
+      </div>
+      <div class="neon-line"></div>
     </section>
 
-    <section id="about">
+    <section id="about" class="section">
+      <span class="section-num">01</span>
       <h2>О себе</h2>
-      <p>Меня зовут Дамир, учусь на IT-специальности. На практике начал разбираться в HTML и CSS: собираю страницы, настраиваю стили и адаптив под телефон. Пока это первые шаги, но мне интересно доводить вёрстку до нормального вида. Этот сайт — моя учебная работа для сдачи отчёта по практике.</p>
+      <div class="card about-card">
+        <p>
+          Меня зовут Дамир, учусь на IT-специальности. На практике начал разбираться в HTML и CSS: собираю страницы, настраиваю стили и адаптив под телефон.
+        </p>
+        <p>
+          Кроме вёрстки пробую серверную часть: делал учебное приложение для афиши и бронирования мест на React + ASP.NET Web API. Пока это первые шаги, но мне интересно доводить проекты до рабочего состояния.
+        </p>
+      </div>
     </section>
 
-    <section id="skills">
+    <section id="skills" class="section">
+      <span class="section-num">02</span>
       <h2>Навыки</h2>
-      <ul class="skills">
-        <li>HTML — теги, структура, семантика</li>
-        <li>CSS — стили, отступы, шрифты</li>
-        <li>Flexbox и Grid</li>
-        <li>Адаптивность под мобильные</li>
-        <li>Git и GitHub</li>
-        <li>Публикация на GitHub Pages</li>
+      <ul class="skills-grid">
+        <li>
+          <strong>HTML5</strong>
+          <span>Семантическая структура, формы, доступность</span>
+        </li>
+        <li>
+          <strong>CSS3</strong>
+          <span>Flexbox, Grid, медиазапросы, тёмная тема</span>
+        </li>
+        <li>
+          <strong>Адаптивная вёрстка</strong>
+          <span>Мобильное меню, сетки, горизонтальный скролл</span>
+        </li>
+        <li>
+          <strong>Git и GitHub</strong>
+          <span>Репозитории, коммиты, публикация на GitHub Pages</span>
+        </li>
+        <li>
+          <strong>React (базово)</strong>
+          <span>SPA-интерфейсы, состояние, запросы к API</span>
+        </li>
+        <li>
+          <strong>ASP.NET Web API</strong>
+          <span>REST-эндпоинты, SQLite / Entity Framework Core</span>
+        </li>
       </ul>
     </section>
 
-    <section id="contacts">
+    <section id="contacts" class="section">
+      <span class="section-num">03</span>
       <h2>Контакты</h2>
-      <address>
-        <a href="mailto:elo170419@gmail.com">elo170419@gmail.com</a>
-        <a href="https://github.com/elo170419-sketch" target="_blank" rel="noopener">github.com/elo170419-sketch</a>
-        <a href="https://t.me/Elo1_1" target="_blank" rel="noopener">Telegram: @Elo1_1</a>
+      <address class="contacts-grid">
+        <a class="contact-card" href="mailto:elo170419@gmail.com">
+          <span class="contact-label">Email</span>
+          <strong>elo170419@gmail.com</strong>
+        </a>
+        <a class="contact-card" href="https://github.com/elo170419-sketch" target="_blank" rel="noopener">
+          <span class="contact-label">GitHub</span>
+          <strong>elo170419-sketch</strong>
+        </a>
+        <a class="contact-card" href="https://t.me/Elo1_1" target="_blank" rel="noopener">
+          <span class="contact-label">Telegram</span>
+          <strong>@Elo1_1</strong>
+        </a>
       </address>
     </section>
 
   </main>
 
-  <footer>
-    <p>Сибагатуллин Дамир, 2026</p>
+  <footer class="footer">
+    <p>© 2026 Сибагатуллин Дамир · сайт-визитка на HTML/CSS</p>
   </footer>
 
 </body>
